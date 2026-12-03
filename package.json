@@ -1,0 +1,8 @@
+{
+  "name": "arc-bend-lab",
+  "version": "1.0.0",
+  "description": "Turn a sign arc into cubic bends",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "ISC"
+}
